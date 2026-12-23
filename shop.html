@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop | VOGUEA</title>
+<meta name="description" content="VOGUEA: timeless essentials and contemporary fashion. A front-end demo store.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body data-page="shop">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main id="main">
+<noscript><p class="wrap">Please turn on JavaScript to browse the VOGUEA store.</p></noscript>
+<div class="wrap">
+ <h1 class="page-title">Shop</h1>
+ <div class="tabs" id="tabs" role="group" aria-label="Product category"></div>
+ <form class="tools" id="tools" role="search">
+  <label class="field"><span>Search products</span><input type="search" id="q" placeholder="Try “coat” or “leather”"></label>
+  <label class="field"><span>Maximum price: <output id="max-out"></output></span><input type="range" id="max" step="500"></label>
+  <label class="field"><span>Sort by</span><select id="sort"><option value="new">Newest</option><option value="popular">Popularity</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select></label>
+ </form>
+ <p class="result muted" id="result" role="status"></p>
+ <div class="grid" id="products"></div>
+</div>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>
